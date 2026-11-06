@@ -83,8 +83,9 @@ that a physical load energized.
 
 ## Existing native Megasquirt receive path
 
-The inspected firmware recognizes extended wire ID **0x01180BB8** on CAN0 with `ecutype=10`
-and channel `dc=1`. The value 0x81180BB8 inside can2040 includes its bit-31 extended-ID flag;
+The inspected firmware recognizes extended wire ID **0x012C02B8** on CAN0 with `ecutype=10`
+and channel `dc=1`. The source compares the decimal literal `2167145144`, which is `0x812C02B8`
+including can2040's bit-31 extended-ID flag (its nearby `0x81180BB8` comment is stale);
 do not put that flag into an ESP32 driver's 29-bit identifier. This incoming control frame
 is different from the PDM's outgoing Megasquirt set/request frames documented in the manual.
 
