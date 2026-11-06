@@ -79,7 +79,8 @@ networking, or blocking delays. Imports come from `env` in [pdm_api.h](include/p
 ## Documentation and checks
 
 - [Host API and snapshot](docs/api.md)
-- [Home Assistant / ESP32 CAN control](docs/home-assistant-can.md)
+- [Native CAN control with updated firmware (no script needed)](docs/native-can-control.md)
+- [Home Assistant / ESP32 CAN script for older firmware](docs/home-assistant-can.md)
 - [USB serial command reference and examples](docs/serial.md)
 
 ```sh

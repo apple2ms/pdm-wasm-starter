@@ -1,5 +1,8 @@
 # Home Assistant / ESP32 control of all 12 outputs
 
+> Updated firmware also supports [native CAN control](native-can-control.md) without a
+> script or parameter slot. The script below remains useful for older firmware.
+
 The supplied `can_output_mask.c` uses the existing script API and one CAN parameter slot.
 It does not require 12 parameter slots or the Megasquirt ECU mode. It is an example
 application protocol, not a native command understood by an unconfigured PDM.
@@ -81,15 +84,15 @@ is not a guaranteed shutdown mechanism in every fault mode. Read back actual out
 telemetry and fault status; a CAN command or accepted request is not an acknowledgement
 that a physical load energized.
 
-## Existing native Megasquirt receive path
+## Older firmware: native Megasquirt receive path
 
-The inspected firmware recognizes extended wire ID **0x012C02B8** on CAN0 with `ecutype=10`
+The older firmware originally inspected recognizes extended wire ID **0x012C02B8** on CAN0 with `ecutype=10`
 and channel `dc=1`. The source compares the decimal literal `2167145144`, which is `0x812C02B8`
 including can2040's bit-31 extended-ID flag (its nearby `0x81180BB8` comment is stale);
 do not put that flag into an ESP32 driver's 29-bit identifier. This incoming control frame
 is different from the PDM's outgoing Megasquirt set/request frames documented in the manual.
 
-This path is not currently a reliable 12-output interface:
+Before the native CAN control update, this path had these limitations:
 
 - Its first loop reads bits `ch-1` from byte 0 even for channels 9–12.
 - The byte 1 handling covers only channels 9–10 and can conflict with that first loop.
@@ -97,7 +100,6 @@ This path is not currently a reliable 12-output interface:
   not just the output command.
 - It shares control with trigger logic; a trigger can keep an output ON.
 
-Use the script above for the current implementation. A future native generic command
-should explicitly decode all 12 bits, validate frame length/type, track freshness for that
-command ID, and specify arbitration with triggers and scripts. It is not implemented by
-this starter repository.
+Use the script above on older firmware, or update the main MCU and use
+[native CAN control](native-can-control.md). The update fixes all 12 bits, command-specific
+freshness, frame validation, and adds a standalone generic mode with exclusive control.
