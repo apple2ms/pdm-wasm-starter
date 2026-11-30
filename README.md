@@ -1,8 +1,12 @@
-# PDM5 WebAssembly scripting starter
+# LDperformance PDM / PMU WebAssembly scripting starter
 
-Build small C automation scripts for the PDM5 main RP2040 using wasm3.
-This repository contains the public API header, examples, a build tool, and integration notes.
-It does not contain or require the PDM firmware source.
+Build and upload custom C automation scripts for the
+[LDperformance PDM / PMU](https://ldperformanceusa.com/product/pdm-pmu/),
+a 12-channel power distribution module. Scripts can use keypad inputs, current
+measurements, and CAN signals to automate output behavior.
+
+The starter kit includes the public API header, example scripts, build tools,
+and CAN integration guides.
 
 ## Quick start
 
@@ -53,7 +57,7 @@ the PDM runs only one module at a time.
 1. Unlock the PDM and connect to its WiFi.
 2. Open `http://192.168.4.1` and find Scripting / User Script (WASM).
 3. Upload the chosen `.wasm`, then select **Send Script to Main MCU**.
-4. Check Enabled/Active in the app or query `wasm_status` over main RP2040 USB serial.
+4. Check Enabled/Active in the app or query `wasm_status` over the PDM's main USB serial port.
 
 A successful transfer replaces `/script.wasm` in the main MCU's LittleFS and requests reload.
 The main MCU also loads that file on boot when scripting is enabled.
