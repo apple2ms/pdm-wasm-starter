@@ -2,6 +2,8 @@
 
 Import the DBC for the device and bus you are configuring. The message IDs in this guide are hexadecimal. Set the interface bitrate to match the bus. CAN0 defaults to 500 kbit/s, and CAN1 runs at 500 kbit/s.
 
+Open a file below and select **Download raw file**, or download the repository ZIP to get the whole bundle.
+
 | DBC | Use it for |
 | --- | --- |
 | [pdm5_primary.dbc](pdm5_primary.dbc) | Primary PDM5 telemetry on CAN0, IDs `0x668–0x672`. Use this for a single PDM5 at the factory base. |
