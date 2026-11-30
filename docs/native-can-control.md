@@ -4,6 +4,9 @@ This interface requires firmware containing `can_output_control.h`. Older firmwa
 not implement generic ECU type 39. Flash the updated main RP2040 firmware before using it;
 no WASM script or CAN parameter slot is needed. The EEPROM layout is unchanged.
 
+See the [CAN databases and import guide](../can/README.md) for the
+ECU-profile DBC and the matching telemetry decoders.
+
 ## Generic controller (ESP32 / Home Assistant)
 
 Select **ECU type 39** using the checksummed serial command body `s,1,6,39`.

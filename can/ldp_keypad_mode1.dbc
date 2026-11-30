@@ -1,0 +1,18 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Keypad ExternalDevice
+
+
+BO_ 533 Mode1RotatingTestPattern: 8 Keypad
+ SG_ RotatingPattern : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+
+CM_ "Standalone keypad mode 1 with base 0x15.";
+CM_ BO_ 533 "The current firmware rotates a one-hot bit through bits 0-6 in byte 0. Local button latches drive the keypad LEDs.";
+
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 10000;
+BA_DEF_DEF_ "GenMsgCycleTime" 0;
+BA_ "GenMsgCycleTime" BO_ 533 20;

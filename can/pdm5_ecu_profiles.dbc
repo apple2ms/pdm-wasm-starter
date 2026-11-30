@@ -1,0 +1,124 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: PDM ExternalController
+
+
+BO_ 1536 GenericOutputRequest: 2 ExternalController
+ SG_ Output1Request : 0|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output2Request : 1|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output3Request : 2|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output4Request : 3|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output5Request : 4|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output6Request : 5|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output7Request : 6|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output8Request : 7|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output9Request : 8|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output10Request : 9|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output11Request : 10|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output12Request : 11|1@1+ (1,0) [0|1] "" PDM
+ SG_ ReservedZero : 12|4@1+ (1,0) [0|0] "" PDM
+
+BO_ 2167145144 MegasquirtOutputRequest: 2 ExternalController
+ SG_ Output1Request : 0|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output2Request : 1|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output3Request : 2|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output4Request : 3|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output5Request : 4|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output6Request : 5|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output7Request : 6|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output8Request : 7|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output9Request : 8|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output10Request : 9|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output11Request : 10|1@1+ (1,0) [0|1] "" PDM
+ SG_ Output12Request : 11|1@1+ (1,0) [0|1] "" PDM
+
+BO_ 2183141432 MegasquirtKeypadState: 1 PDM
+ SG_ Button1Inverted : 0|1@1+ (1,0) [0|1] "" ExternalController
+ SG_ Button2Inverted : 1|1@1+ (1,0) [0|1] "" ExternalController
+ SG_ Button3Inverted : 2|1@1+ (1,0) [0|1] "" ExternalController
+ SG_ Button4Inverted : 3|1@1+ (1,0) [0|1] "" ExternalController
+ SG_ Button5Inverted : 4|1@1+ (1,0) [0|1] "" ExternalController
+ SG_ Button6Inverted : 5|1@1+ (1,0) [0|1] "" ExternalController
+ SG_ Button7Inverted : 6|1@1+ (1,0) [0|1] "" ExternalController
+ SG_ Button8Inverted : 7|1@1+ (1,0) [0|1] "" ExternalController
+
+BO_ 2183436344 MegasquirtStartupRequest: 3 PDM
+ SG_ Table : 0|8@1+ (1,0) [0|255] "" ExternalController
+ SG_ OffsetHigh : 8|8@1+ (1,0) [0|255] "" ExternalController
+ SG_ RequestedBytes : 16|5@1+ (1,0) [0|31] "" ExternalController
+ SG_ OffsetLow : 21|3@1+ (1,0) [0|7] "" ExternalController
+
+BO_ 1634 EMUKeypadMomentary: 8 PDM
+ SG_ Keypad1_Button1 : 4|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad1_Button2 : 0|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad1_Button3 : 12|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad1_Button4 : 8|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad1_Button5 : 20|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad1_Button6 : 16|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad2_Button1 : 28|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad2_Button2 : 24|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad2_Button3 : 36|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad2_Button4 : 32|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad2_Button5 : 44|4@1+ (1,0) [0|15] "" ExternalController
+ SG_ Keypad2_Button6 : 40|4@1+ (1,0) [0|15] "" ExternalController
+
+CM_ "PDM5 CAN0 frames for optional ECU modes. Select frames matching the configured ECU mode.";
+CM_ BO_ 1536 "ECU type 39. Send exactly 2 bytes. Each frame replaces the mask. A request expires after more than 2 seconds.";
+CM_ BO_ 2167145144 "ECU type 10. Extended wire ID 0x012C02B8. Use 2 bytes for all outputs. Firmware also accepts DLC 1-8. DLC 1 clears requests for outputs 9-12. A request expires after more than 2 seconds.";
+CM_ BO_ 2183141432 "ECU type 10. Megasquirt set at offset 136. Keypad 1 bits are inverted on the wire.";
+CM_ BO_ 2183436344 "ECU type 10. Startup payload 07 11 22. Requests 2 bytes from table 7 at offset 137.";
+CM_ BO_ 1634 "ECU type 12.";
+
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 10000;
+BA_DEF_DEF_ "GenMsgCycleTime" 0;
+BA_ "GenMsgCycleTime" BO_ 2183141432 120;
+BA_ "GenMsgCycleTime" BO_ 1634 120;
+
+VAL_ 1536 Output1Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output2Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output3Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output4Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output5Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output6Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output7Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output8Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output9Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output10Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output11Request 0 "Off" 1 "On" ;
+VAL_ 1536 Output12Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output1Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output2Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output3Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output4Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output5Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output6Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output7Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output8Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output9Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output10Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output11Request 0 "Off" 1 "On" ;
+VAL_ 2167145144 Output12Request 0 "Off" 1 "On" ;
+VAL_ 2183141432 Button1Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 2183141432 Button2Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 2183141432 Button3Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 2183141432 Button4Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 2183141432 Button5Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 2183141432 Button6Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 2183141432 Button7Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 2183141432 Button8Inverted 0 "Active" 1 "Inactive" ;
+VAL_ 1634 Keypad1_Button1 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad1_Button2 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad1_Button3 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad1_Button4 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad1_Button5 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad1_Button6 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad2_Button1 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad2_Button2 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad2_Button3 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad2_Button4 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad2_Button5 0 "Released" 15 "Pressed" ;
+VAL_ 1634 Keypad2_Button6 0 "Released" 15 "Pressed" ;

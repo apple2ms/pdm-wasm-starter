@@ -1,0 +1,382 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: PDM Blink1 Blink2 Blink3 Blink4
+
+
+BO_ 0 CANopen_NMT: 2 PDM
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ NodeID : 8|8@1+ (1,0) [0|127] "" Vector__XXX
+
+BO_ 405 Blink1_KeyState: 5 Blink1
+ SG_ Key1 : 0|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key2 : 1|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key3 : 2|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key4 : 3|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key5 : 4|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key6 : 5|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key7 : 6|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key8 : 7|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key9 : 8|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key10 : 9|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key11 : 10|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key12 : 11|1@1+ (1,0) [0|1] "" PDM
+ SG_ Tick100ms : 32|8@1+ (1,0) [0|255] "" PDM
+
+BO_ 533 Blink1_LEDOn: 8 PDM
+ SG_ Key1_Red : 0|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key2_Red : 1|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key3_Red : 2|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key4_Red : 3|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key5_Red : 4|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key6_Red : 5|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key7_Red : 6|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key8_Red : 7|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key9_Red : 8|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key10_Red : 9|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key11_Red : 10|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key12_Red : 11|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key1_Green : 12|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key2_Green : 13|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key3_Green : 14|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key4_Green : 15|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key5_Green : 16|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key6_Green : 17|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key7_Green : 18|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key8_Green : 19|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key9_Green : 20|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key10_Green : 21|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key11_Green : 22|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key12_Green : 23|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key1_Blue : 24|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key2_Blue : 25|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key3_Blue : 26|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key4_Blue : 27|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key5_Blue : 28|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key6_Blue : 29|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key7_Blue : 30|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key8_Blue : 31|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key9_Blue : 32|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key10_Blue : 33|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key11_Blue : 34|1@1+ (1,0) [0|1] "" Blink1
+ SG_ Key12_Blue : 35|1@1+ (1,0) [0|1] "" Blink1
+
+BO_ 1045 Blink1_LEDBrightness: 8 PDM
+ SG_ LEDBrightness : 0|8@1+ (1,0) [0|63] "" Blink1
+
+BO_ 1301 Blink1_Backlight: 8 PDM
+ SG_ BacklightBrightness : 0|8@1+ (1,0) [0|63] "" Blink1
+ SG_ BacklightColor : 8|8@1+ (1,0) [0|9] "" Blink1
+
+BO_ 1557 Blink1_SDORequest: 8 PDM
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" Blink1
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" Blink1
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" Blink1
+ SG_ Value : 32|8@1+ (1,0) [0|255] "" Blink1
+
+BO_ 1429 Blink1_SDOResponse: 8 Blink1
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" PDM
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" PDM
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" PDM
+ SG_ DataOrAbortCode : 32|32@1+ (1,0) [0|4294967295] "" PDM
+
+BO_ 404 Blink2_KeyState: 5 Blink2
+ SG_ Key1 : 0|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key2 : 1|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key3 : 2|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key4 : 3|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key5 : 4|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key6 : 5|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key7 : 6|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key8 : 7|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key9 : 8|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key10 : 9|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key11 : 10|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key12 : 11|1@1+ (1,0) [0|1] "" PDM
+ SG_ Tick100ms : 32|8@1+ (1,0) [0|255] "" PDM
+
+BO_ 532 Blink2_LEDOn: 8 PDM
+ SG_ Key1_Red : 0|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key2_Red : 1|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key3_Red : 2|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key4_Red : 3|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key5_Red : 4|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key6_Red : 5|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key7_Red : 6|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key8_Red : 7|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key9_Red : 8|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key10_Red : 9|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key11_Red : 10|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key12_Red : 11|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key1_Green : 12|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key2_Green : 13|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key3_Green : 14|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key4_Green : 15|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key5_Green : 16|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key6_Green : 17|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key7_Green : 18|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key8_Green : 19|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key9_Green : 20|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key10_Green : 21|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key11_Green : 22|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key12_Green : 23|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key1_Blue : 24|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key2_Blue : 25|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key3_Blue : 26|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key4_Blue : 27|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key5_Blue : 28|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key6_Blue : 29|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key7_Blue : 30|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key8_Blue : 31|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key9_Blue : 32|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key10_Blue : 33|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key11_Blue : 34|1@1+ (1,0) [0|1] "" Blink2
+ SG_ Key12_Blue : 35|1@1+ (1,0) [0|1] "" Blink2
+
+BO_ 1044 Blink2_LEDBrightness: 8 PDM
+ SG_ LEDBrightness : 0|8@1+ (1,0) [0|63] "" Blink2
+
+BO_ 1300 Blink2_Backlight: 8 PDM
+ SG_ BacklightBrightness : 0|8@1+ (1,0) [0|63] "" Blink2
+ SG_ BacklightColor : 8|8@1+ (1,0) [0|9] "" Blink2
+
+BO_ 1556 Blink2_SDORequest: 8 PDM
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" Blink2
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" Blink2
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" Blink2
+ SG_ Value : 32|8@1+ (1,0) [0|255] "" Blink2
+
+BO_ 1428 Blink2_SDOResponse: 8 Blink2
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" PDM
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" PDM
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" PDM
+ SG_ DataOrAbortCode : 32|32@1+ (1,0) [0|4294967295] "" PDM
+
+BO_ 403 Blink3_KeyState: 5 Blink3
+ SG_ Key1 : 0|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key2 : 1|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key3 : 2|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key4 : 3|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key5 : 4|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key6 : 5|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key7 : 6|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key8 : 7|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key9 : 8|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key10 : 9|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key11 : 10|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key12 : 11|1@1+ (1,0) [0|1] "" PDM
+ SG_ Tick100ms : 32|8@1+ (1,0) [0|255] "" PDM
+
+BO_ 531 Blink3_LEDOn: 8 PDM
+ SG_ Key1_Red : 0|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key2_Red : 1|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key3_Red : 2|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key4_Red : 3|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key5_Red : 4|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key6_Red : 5|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key7_Red : 6|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key8_Red : 7|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key9_Red : 8|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key10_Red : 9|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key11_Red : 10|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key12_Red : 11|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key1_Green : 12|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key2_Green : 13|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key3_Green : 14|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key4_Green : 15|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key5_Green : 16|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key6_Green : 17|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key7_Green : 18|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key8_Green : 19|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key9_Green : 20|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key10_Green : 21|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key11_Green : 22|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key12_Green : 23|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key1_Blue : 24|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key2_Blue : 25|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key3_Blue : 26|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key4_Blue : 27|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key5_Blue : 28|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key6_Blue : 29|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key7_Blue : 30|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key8_Blue : 31|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key9_Blue : 32|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key10_Blue : 33|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key11_Blue : 34|1@1+ (1,0) [0|1] "" Blink3
+ SG_ Key12_Blue : 35|1@1+ (1,0) [0|1] "" Blink3
+
+BO_ 1043 Blink3_LEDBrightness: 8 PDM
+ SG_ LEDBrightness : 0|8@1+ (1,0) [0|63] "" Blink3
+
+BO_ 1299 Blink3_Backlight: 8 PDM
+ SG_ BacklightBrightness : 0|8@1+ (1,0) [0|63] "" Blink3
+ SG_ BacklightColor : 8|8@1+ (1,0) [0|9] "" Blink3
+
+BO_ 1555 Blink3_SDORequest: 8 PDM
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" Blink3
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" Blink3
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" Blink3
+ SG_ Value : 32|8@1+ (1,0) [0|255] "" Blink3
+
+BO_ 1427 Blink3_SDOResponse: 8 Blink3
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" PDM
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" PDM
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" PDM
+ SG_ DataOrAbortCode : 32|32@1+ (1,0) [0|4294967295] "" PDM
+
+BO_ 402 Blink4_KeyState: 5 Blink4
+ SG_ Key1 : 0|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key2 : 1|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key3 : 2|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key4 : 3|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key5 : 4|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key6 : 5|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key7 : 6|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key8 : 7|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key9 : 8|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key10 : 9|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key11 : 10|1@1+ (1,0) [0|1] "" PDM
+ SG_ Key12 : 11|1@1+ (1,0) [0|1] "" PDM
+ SG_ Tick100ms : 32|8@1+ (1,0) [0|255] "" PDM
+
+BO_ 530 Blink4_LEDOn: 8 PDM
+ SG_ Key1_Red : 0|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key2_Red : 1|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key3_Red : 2|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key4_Red : 3|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key5_Red : 4|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key6_Red : 5|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key7_Red : 6|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key8_Red : 7|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key9_Red : 8|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key10_Red : 9|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key11_Red : 10|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key12_Red : 11|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key1_Green : 12|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key2_Green : 13|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key3_Green : 14|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key4_Green : 15|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key5_Green : 16|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key6_Green : 17|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key7_Green : 18|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key8_Green : 19|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key9_Green : 20|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key10_Green : 21|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key11_Green : 22|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key12_Green : 23|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key1_Blue : 24|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key2_Blue : 25|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key3_Blue : 26|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key4_Blue : 27|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key5_Blue : 28|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key6_Blue : 29|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key7_Blue : 30|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key8_Blue : 31|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key9_Blue : 32|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key10_Blue : 33|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key11_Blue : 34|1@1+ (1,0) [0|1] "" Blink4
+ SG_ Key12_Blue : 35|1@1+ (1,0) [0|1] "" Blink4
+
+BO_ 1042 Blink4_LEDBrightness: 8 PDM
+ SG_ LEDBrightness : 0|8@1+ (1,0) [0|63] "" Blink4
+
+BO_ 1298 Blink4_Backlight: 8 PDM
+ SG_ BacklightBrightness : 0|8@1+ (1,0) [0|63] "" Blink4
+ SG_ BacklightColor : 8|8@1+ (1,0) [0|9] "" Blink4
+
+BO_ 1554 Blink4_SDORequest: 8 PDM
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" Blink4
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" Blink4
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" Blink4
+ SG_ Value : 32|8@1+ (1,0) [0|255] "" Blink4
+
+BO_ 1426 Blink4_SDOResponse: 8 Blink4
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" PDM
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" PDM
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" PDM
+ SG_ DataOrAbortCode : 32|32@1+ (1,0) [0|4294967295] "" PDM
+
+CM_ "Blink CANopen keypad layouts used by PDM5. A PKP-2600SI occupies its configured slot and the next slot.";
+CM_ BO_ 0 "Node 0 addresses all CANopen nodes.";
+CM_ BO_ 405 "Key-state TPDO. PDM can also read the fields in longer frames.";
+CM_ SG_ 405 Tick100ms "Free-running counter increments every 100 ms and wraps at 255.";
+CM_ BO_ 533 "PDM wire layout for 12 keys. A physical unit needs two consecutive PDM keypad slots.";
+CM_ SG_ 1301 BacklightColor "0 keeps the current color.";
+CM_ BO_ 1557 "PDM writes one byte using command 0x2F and index 0x2003. Subindex 0x04 color, 0x05 LED brightness, 0x06 backlight brightness.";
+CM_ BO_ 404 "Key-state TPDO. PDM can also read the fields in longer frames.";
+CM_ SG_ 404 Tick100ms "Free-running counter increments every 100 ms and wraps at 255.";
+CM_ BO_ 532 "PDM wire layout for 12 keys. A physical unit needs two consecutive PDM keypad slots.";
+CM_ SG_ 1300 BacklightColor "0 keeps the current color.";
+CM_ BO_ 1556 "PDM writes one byte using command 0x2F and index 0x2003. Subindex 0x04 color, 0x05 LED brightness, 0x06 backlight brightness.";
+CM_ BO_ 403 "Key-state TPDO. PDM can also read the fields in longer frames.";
+CM_ SG_ 403 Tick100ms "Free-running counter increments every 100 ms and wraps at 255.";
+CM_ BO_ 531 "PDM wire layout for 12 keys. A physical unit needs two consecutive PDM keypad slots.";
+CM_ SG_ 1299 BacklightColor "0 keeps the current color.";
+CM_ BO_ 1555 "PDM writes one byte using command 0x2F and index 0x2003. Subindex 0x04 color, 0x05 LED brightness, 0x06 backlight brightness.";
+CM_ BO_ 402 "Key-state TPDO. PDM can also read the fields in longer frames.";
+CM_ SG_ 402 Tick100ms "Free-running counter increments every 100 ms and wraps at 255.";
+CM_ BO_ 530 "PDM wire layout for 12 keys. A physical unit needs two consecutive PDM keypad slots.";
+CM_ SG_ 1298 BacklightColor "0 keeps the current color.";
+CM_ BO_ 1554 "PDM writes one byte using command 0x2F and index 0x2003. Subindex 0x04 color, 0x05 LED brightness, 0x06 backlight brightness.";
+
+
+VAL_ 0 Command 1 "Start" 2 "Stop" 128 "PreOperational" 129 "ResetNode" 130 "ResetCommunication" ;
+VAL_ 405 Key1 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key2 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key3 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key4 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key5 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key6 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key7 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key8 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key9 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key10 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key11 0 "Released" 1 "Pressed" ;
+VAL_ 405 Key12 0 "Released" 1 "Pressed" ;
+VAL_ 1557 Command 47 "WriteOneByte" ;
+VAL_ 1429 Command 96 "WriteAcknowledged" 128 "Abort" ;
+VAL_ 404 Key1 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key2 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key3 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key4 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key5 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key6 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key7 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key8 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key9 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key10 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key11 0 "Released" 1 "Pressed" ;
+VAL_ 404 Key12 0 "Released" 1 "Pressed" ;
+VAL_ 1556 Command 47 "WriteOneByte" ;
+VAL_ 1428 Command 96 "WriteAcknowledged" 128 "Abort" ;
+VAL_ 403 Key1 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key2 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key3 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key4 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key5 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key6 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key7 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key8 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key9 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key10 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key11 0 "Released" 1 "Pressed" ;
+VAL_ 403 Key12 0 "Released" 1 "Pressed" ;
+VAL_ 1555 Command 47 "WriteOneByte" ;
+VAL_ 1427 Command 96 "WriteAcknowledged" 128 "Abort" ;
+VAL_ 402 Key1 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key2 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key3 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key4 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key5 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key6 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key7 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key8 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key9 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key10 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key11 0 "Released" 1 "Pressed" ;
+VAL_ 402 Key12 0 "Released" 1 "Pressed" ;
+VAL_ 1554 Command 47 "WriteOneByte" ;
+VAL_ 1426 Command 96 "WriteAcknowledged" 128 "Abort" ;

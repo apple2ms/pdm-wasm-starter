@@ -1,0 +1,86 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Keypad ExternalDevice
+
+
+BO_ 2565865249 Mode0KeypadReport: 8 Keypad
+ SG_ ReportType M : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ ButtonNumber m1 : 24|8@1+ (1,0) [1|6] "" ExternalDevice
+ SG_ Pressed m1 : 32|8@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ KeypadBase m1 : 40|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ HeartbeatCounter m249 : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ Button1 m249 : 32|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ Button2 m249 : 33|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ Button3 m249 : 34|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ Button4 m249 : 35|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ Button5 m249 : 36|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ Button6 m249 : 37|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ HeartbeatSource m249 : 56|8@1+ (1,0) [0|255] "" ExternalDevice
+
+BO_ 2565808384 Mode0KeypadCommand: 8 ExternalDevice
+ SG_ PrefixLength : 0|8@1+ (1,0) [0|255] "" Keypad
+ SG_ PrefixCode : 8|8@1+ (1,0) [0|255] "" Keypad
+ SG_ Command M : 16|8@1+ (1,0) [0|255] "" Keypad
+ SG_ LEDNumber m1 : 24|8@1+ (1,0) [1|6] "" Keypad
+ SG_ LEDColor m1 : 32|8@1+ (1,0) [0|255] "" Keypad
+ SG_ LEDState m1 : 40|8@1+ (1,0) [0|3] "" Keypad
+ SG_ LEDBrightness m2 : 24|8@1+ (1,0) [0|63] "" Keypad
+ SG_ BacklightBrightness m3 : 24|8@1+ (1,0) [0|63] "" Keypad
+
+BO_ 2565808639 Mode0KeypadReply: 8 Keypad
+ SG_ ReplyType M : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ LEDState m0 : 8|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ LEDNumber m0 : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ LEDColor m0 : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ SecondaryColor m0 : 32|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ ProtocolCode m4 : 8|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ Command m4 : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ VersionPrefix m4 : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ MajorASCII m4 : 32|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ VersionDot m4 : 40|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ MinorASCII m4 : 48|8@1+ (1,0) [0|255] "" ExternalDevice
+
+BO_ 0 Mode0_CANopenNMT: 2 ExternalDevice
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" Keypad
+ SG_ NodeID : 8|8@1+ (1,0) [0|127] "" Keypad
+
+BO_ 128 Mode0_CANopenSYNC: 0 ExternalDevice
+
+BO_ 1825 Mode0_CANopenBootup: 1 Keypad
+ SG_ Bootup : 0|8@1+ (1,0) [0|0] "" ExternalDevice
+
+BO_ 1057 Mode0_CANopenLEDBrightness: 1 ExternalDevice
+ SG_ LEDBrightness : 0|8@1+ (1,0) [0|63] "" Keypad
+
+BO_ 1313 Mode0_CANopenBacklight: 2 ExternalDevice
+ SG_ BacklightBrightness : 0|8@1+ (1,0) [0|63] "" Keypad
+ SG_ BacklightColor : 8|8@1+ (1,0) [0|9] "" Keypad
+
+BO_ 1569 Mode0_CANopenSDORequest: 8 ExternalDevice
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" Keypad
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" Keypad
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" Keypad
+ SG_ Data : 32|32@1+ (1,0) [0|4294967295] "" Keypad
+
+BO_ 1441 Mode0_CANopenSDOResponse: 8 Keypad
+ SG_ Command : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ Index : 8|16@1+ (1,0) [0|65535] "" ExternalDevice
+ SG_ SubIndex : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ Data : 32|32@1+ (1,0) [0|4294967295] "" ExternalDevice
+
+CM_ "Standalone keypad mode 0. Defaults after selecting mode 0 are base and source 0x21 and destination 0xFF.";
+CM_ BO_ 2565865249 "Proprietary extended key events and optional periodic/heartbeat reporting. Bytes 0-1 are 04 1B. Heartbeat is disabled by default.";
+CM_ BO_ 2565808384 "ECU command from source 0x00 to keypad base 0x21. The keypad checks the 04 1B prefix.";
+CM_ BO_ 2565808639 "Reply ID expression in firmware uses source 0x21 in the middle byte and destination 0xFF in the low byte. LED ACK is optional.";
+CM_ BO_ 1057 "Minimum accepted DLC 1.";
+CM_ BO_ 1313 "Minimum accepted DLC 2.";
+CM_ SG_ 1313 BacklightColor "0 keeps the current color.";
+
+
+VAL_ 2565865249 ReportType 1 "KeyState" 249 "Heartbeat" ;
+VAL_ 2565808639 ReplyType 0 "LEDAck" 4 "SoftwareReply" ;
+VAL_ 0 Command 1 "Start" 2 "Stop" 128 "PreOperational" 129 "ResetNode" 130 "ResetCommunication" ;

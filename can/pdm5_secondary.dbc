@@ -1,0 +1,270 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: PDM_Secondary ExternalDevice
+
+
+BO_ 1656 PDM2_System: 8 PDM_Secondary
+ SG_ PDM2_ProtocolVersion : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_Keypad1Period : 8|8@1+ (1,0) [0|255] "ms" ExternalDevice
+ SG_ PDM2_BatterySenseRaw : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_Temperature1 : 24|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Temperature2 : 32|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Temperature3 : 40|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Temperature4 : 48|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_BoostSenseRaw : 56|8@1+ (1,0) [0|255] "" ExternalDevice
+
+BO_ 1657 PDM2_PackedOutputStatus: 8 PDM_Secondary
+ SG_ PDM2_CH1_StateNonzero : 4|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_StateLow3 : 5|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH2_StateNonzero : 0|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_StateLow3 : 1|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH3_StateNonzero : 12|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_StateLow3 : 13|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH4_StateNonzero : 8|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_StateLow3 : 9|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH5_StateNonzero : 20|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_StateLow3 : 21|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH6_StateNonzero : 16|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_StateLow3 : 17|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH7_StateNonzero : 28|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_StateLow3 : 29|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH8_StateNonzero : 24|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_StateLow3 : 25|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH9_StateNonzero : 36|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_StateLow3 : 37|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH10_StateNonzero : 32|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_StateLow3 : 33|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH11_StateNonzero : 44|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_StateLow3 : 45|3@1+ (1,0) [0|7] "" ExternalDevice
+ SG_ PDM2_CH12_StateNonzero : 40|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_StateLow3 : 41|3@1+ (1,0) [0|7] "" ExternalDevice
+
+BO_ 1658 PDM2_AnalogPulldown: 8 PDM_Secondary
+ SG_ PDM2_IN1Raw : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN2Raw : 8|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN3Raw : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN4Raw : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN5Raw : 32|8@1+ (1,0) [0|255] "" ExternalDevice
+
+BO_ 1659 PDM2_AnalogPullup: 8 PDM_Secondary
+ SG_ PDM2_IN6Raw : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN7Raw : 8|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN8Raw : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN9Raw : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_IN10Raw : 32|8@1+ (1,0) [0|255] "" ExternalDevice
+
+BO_ 1660 PDM2_Current1to8: 8 PDM_Secondary
+ SG_ PDM2_CH1_Current : 0|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH2_Current : 8|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH3_Current : 16|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH4_Current : 24|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH5_Current : 32|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH6_Current : 40|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH7_Current : 48|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH8_Current : 56|8@1+ (1,0) [0|255] "A" ExternalDevice
+
+BO_ 1661 PDM2_Current9to12: 8 PDM_Secondary
+ SG_ PDM2_CH9_Current : 0|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH10_Current : 8|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH11_Current : 16|8@1+ (1,0) [0|255] "A" ExternalDevice
+ SG_ PDM2_CH12_Current : 24|8@1+ (1,0) [0|255] "A" ExternalDevice
+
+BO_ 1662 PDM2_Voltage1to8: 8 PDM_Secondary
+ SG_ PDM2_CH1_VoltageRaw : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH2_VoltageRaw : 8|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH3_VoltageRaw : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH4_VoltageRaw : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH5_VoltageRaw : 32|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH6_VoltageRaw : 40|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH7_VoltageRaw : 48|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH8_VoltageRaw : 56|8@1+ (1,0) [0|255] "" ExternalDevice
+
+BO_ 1663 PDM2_Voltage9to12: 8 PDM_Secondary
+ SG_ PDM2_CH9_VoltageRaw : 0|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH10_VoltageRaw : 8|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH11_VoltageRaw : 16|8@1+ (1,0) [0|255] "" ExternalDevice
+ SG_ PDM2_CH12_VoltageRaw : 24|8@1+ (1,0) [0|255] "" ExternalDevice
+
+BO_ 1664 PDM2_Temperatures: 8 PDM_Secondary
+ SG_ PDM2_Sensor1_Temperature : 0|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Sensor2_Temperature : 8|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Sensor3_Temperature : 16|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Sensor4_Temperature : 24|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Sensor5_Temperature : 32|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Sensor6_Temperature : 40|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Sensor7_Temperature : 48|8@1+ (1,0) [0|255] "degC" ExternalDevice
+ SG_ PDM2_Sensor8_Temperature : 56|8@1+ (1,0) [0|255] "degC" ExternalDevice
+
+BO_ 1665 PDM2_FullState0to7: 8 PDM_Secondary
+ SG_ PDM2_IgnitionOn : 0|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_VBATProtectionActive : 3|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_VBATOverride : 4|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_WasmEnabled : 5|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_WasmActive : 6|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_ConfigUnlocked : 7|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_OnFlag : 8|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_Overcurrent : 9|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_Undercurrent : 10|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_Overtemperature : 11|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_SoftStart : 12|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_ManualOverride : 13|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_TriggerControl : 14|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH1_CANControl : 15|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_OnFlag : 16|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_Overcurrent : 17|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_Undercurrent : 18|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_Overtemperature : 19|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_SoftStart : 20|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_ManualOverride : 21|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_TriggerControl : 22|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH2_CANControl : 23|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_OnFlag : 24|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_Overcurrent : 25|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_Undercurrent : 26|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_Overtemperature : 27|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_SoftStart : 28|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_ManualOverride : 29|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_TriggerControl : 30|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH3_CANControl : 31|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_OnFlag : 32|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_Overcurrent : 33|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_Undercurrent : 34|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_Overtemperature : 35|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_SoftStart : 36|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_ManualOverride : 37|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_TriggerControl : 38|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH4_CANControl : 39|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_OnFlag : 40|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_Overcurrent : 41|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_Undercurrent : 42|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_Overtemperature : 43|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_SoftStart : 44|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_ManualOverride : 45|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_TriggerControl : 46|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH5_CANControl : 47|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_OnFlag : 48|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_Overcurrent : 49|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_Undercurrent : 50|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_Overtemperature : 51|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_SoftStart : 52|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_ManualOverride : 53|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_TriggerControl : 54|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH6_CANControl : 55|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_OnFlag : 56|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_Overcurrent : 57|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_Undercurrent : 58|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_Overtemperature : 59|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_SoftStart : 60|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_ManualOverride : 61|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_TriggerControl : 62|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH7_CANControl : 63|1@1+ (1,0) [0|1] "" ExternalDevice
+
+BO_ 1666 PDM2_FullState8to12: 8 PDM_Secondary
+ SG_ PDM2_CH8_OnFlag : 0|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_Overcurrent : 1|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_Undercurrent : 2|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_Overtemperature : 3|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_SoftStart : 4|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_ManualOverride : 5|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_TriggerControl : 6|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH8_CANControl : 7|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_OnFlag : 8|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_Overcurrent : 9|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_Undercurrent : 10|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_SoftStart : 12|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_ManualOverride : 13|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_TriggerControl : 14|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH9_CANControl : 15|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_OnFlag : 16|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_Overcurrent : 17|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_Undercurrent : 18|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_SoftStart : 20|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_ManualOverride : 21|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_TriggerControl : 22|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH10_CANControl : 23|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_OnFlag : 24|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_Overcurrent : 25|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_Undercurrent : 26|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_SoftStart : 28|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_ManualOverride : 29|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_TriggerControl : 30|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH11_CANControl : 31|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_OnFlag : 32|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_Overcurrent : 33|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_Undercurrent : 34|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_SoftStart : 36|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_ManualOverride : 37|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_TriggerControl : 38|1@1+ (1,0) [0|1] "" ExternalDevice
+ SG_ PDM2_CH12_CANControl : 39|1@1+ (1,0) [0|1] "" ExternalDevice
+
+CM_ "PDM5 secondary telemetry on CAN0 at base 0x678. Adjust all message IDs together if the configured base changes.";
+CM_ BO_ 1656 "CAN output version 0x10. Voltage sense values are ADC-derived bytes.";
+CM_ BO_ 1657 "Each nibble carries the low three flags of the state byte in bits 1-3 and state > 0 in bit 0.";
+CM_ SG_ 1657 PDM2_CH1_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH1_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH2_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH2_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH3_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH3_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH4_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH4_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH5_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH5_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH6_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH6_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH7_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH7_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH8_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH8_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH9_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH9_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH10_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH10_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH11_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH11_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ SG_ 1657 PDM2_CH12_StateNonzero "Any channel state bit is set. This can include a fault or a control flag.";
+CM_ SG_ 1657 PDM2_CH12_StateLow3 "Bit 0 ON flag, bit 1 overcurrent, bit 2 undercurrent.";
+CM_ BO_ 1658 "Wire value is (ADC count - 1) / 4, using integer arithmetic.";
+CM_ BO_ 1659 "Configurator inputs 6-10 correspond to hardware labels IN9-IN13. Wire value is (ADC count - 1) / 4.";
+CM_ BO_ 1660 "Whole amperes, saturated at 255 A.";
+CM_ BO_ 1661 "Whole amperes, saturated at 255 A.";
+CM_ BO_ 1662 "Wire value is (ADC count - 1) / 4, using integer arithmetic.";
+CM_ BO_ 1663 "Wire value is (ADC count - 1) / 4, using integer arithmetic.";
+CM_ SG_ 1665 PDM2_CH1_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1665 PDM2_CH1_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1665 PDM2_CH2_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1665 PDM2_CH2_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1665 PDM2_CH3_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1665 PDM2_CH3_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1665 PDM2_CH4_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1665 PDM2_CH4_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1665 PDM2_CH5_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1665 PDM2_CH5_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1665 PDM2_CH6_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1665 PDM2_CH6_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1665 PDM2_CH7_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1665 PDM2_CH7_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1666 PDM2_CH8_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1666 PDM2_CH8_Overtemperature "Temperature protection applies to channels 1-8.";
+CM_ SG_ 1666 PDM2_CH9_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1666 PDM2_CH10_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1666 PDM2_CH11_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+CM_ SG_ 1666 PDM2_CH12_OnFlag "Can remain set during a fault. Check fault flags when interpreting output state.";
+
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 10000;
+BA_DEF_DEF_ "GenMsgCycleTime" 0;
+BA_ "GenMsgCycleTime" BO_ 1656 120;
+BA_ "GenMsgCycleTime" BO_ 1657 120;
+BA_ "GenMsgCycleTime" BO_ 1658 120;
+BA_ "GenMsgCycleTime" BO_ 1659 120;
+BA_ "GenMsgCycleTime" BO_ 1660 120;
+BA_ "GenMsgCycleTime" BO_ 1661 120;
+BA_ "GenMsgCycleTime" BO_ 1662 120;
+BA_ "GenMsgCycleTime" BO_ 1663 120;
+BA_ "GenMsgCycleTime" BO_ 1664 120;
+BA_ "GenMsgCycleTime" BO_ 1665 120;
+BA_ "GenMsgCycleTime" BO_ 1666 120;

@@ -1,0 +1,44 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: PDM Keypad1 Keypad2 Keypad3 Keypad4
+
+
+BO_ 534 Keypad1_Lighting: 4 PDM
+ SG_ LED_Brightness : 0|8@1+ (1,0) [0|63] "" Keypad1
+ SG_ BacklightBrightness : 8|8@1+ (1,0) [0|63] "" Keypad1
+ SG_ BacklightColor : 16|8@1+ (1,0) [0|9] "" Keypad1
+ SG_ Persist : 24|1@1+ (1,0) [0|1] "" Keypad1
+
+BO_ 533 Keypad2_Lighting: 4 PDM
+ SG_ LED_Brightness : 0|8@1+ (1,0) [0|63] "" Keypad2
+ SG_ BacklightBrightness : 8|8@1+ (1,0) [0|63] "" Keypad2
+ SG_ BacklightColor : 16|8@1+ (1,0) [0|9] "" Keypad2
+ SG_ Persist : 24|1@1+ (1,0) [0|1] "" Keypad2
+
+BO_ 532 Keypad3_Lighting: 4 PDM
+ SG_ LED_Brightness : 0|8@1+ (1,0) [0|63] "" Keypad3
+ SG_ BacklightBrightness : 8|8@1+ (1,0) [0|63] "" Keypad3
+ SG_ BacklightColor : 16|8@1+ (1,0) [0|9] "" Keypad3
+ SG_ Persist : 24|1@1+ (1,0) [0|1] "" Keypad3
+
+BO_ 531 Keypad4_Lighting: 4 PDM
+ SG_ LED_Brightness : 0|8@1+ (1,0) [0|63] "" Keypad4
+ SG_ BacklightBrightness : 8|8@1+ (1,0) [0|63] "" Keypad4
+ SG_ BacklightColor : 16|8@1+ (1,0) [0|9] "" Keypad4
+ SG_ Persist : 24|1@1+ (1,0) [0|1] "" Keypad4
+
+CM_ "LDP mode 2 lighting commands. Import separately from the RGB DBC or filter DLC 4. Slots 2-4 share IDs with DLC 8 RGB frames for slots 1-3.";
+CM_ SG_ 534 LED_Brightness "0 selects the stored default. The keypad clamps values above 63.";
+CM_ SG_ 533 LED_Brightness "0 selects the stored default. The keypad clamps values above 63.";
+CM_ SG_ 532 LED_Brightness "0 selects the stored default. The keypad clamps values above 63.";
+CM_ SG_ 531 LED_Brightness "0 selects the stored default. The keypad clamps values above 63.";
+
+
+VAL_ 534 BacklightColor 0 "Off" 1 "Red" 2 "Green" 3 "Blue" 4 "Yellow" 5 "Cyan" 6 "Violet" 7 "White" 8 "Amber" 9 "YellowGreen" ;
+VAL_ 533 BacklightColor 0 "Off" 1 "Red" 2 "Green" 3 "Blue" 4 "Yellow" 5 "Cyan" 6 "Violet" 7 "White" 8 "Amber" 9 "YellowGreen" ;
+VAL_ 532 BacklightColor 0 "Off" 1 "Red" 2 "Green" 3 "Blue" 4 "Yellow" 5 "Cyan" 6 "Violet" 7 "White" 8 "Amber" 9 "YellowGreen" ;
+VAL_ 531 BacklightColor 0 "Off" 1 "Red" 2 "Green" 3 "Blue" 4 "Yellow" 5 "Cyan" 6 "Violet" 7 "White" 8 "Amber" 9 "YellowGreen" ;

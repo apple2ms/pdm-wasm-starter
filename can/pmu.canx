@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CANbuseXport>
+  <mob id="m_pmu1" canbusID="668" canbusIF="1" width="8">
+    <frame offset="0" id="system_data">
+      <channel id="pmu1_can_ver" type="u8" byteOffset="0"/>
+      <channel id="pmu1_keypad_period_ms" type="u8" byteOffset="1"/>
+      <channel id="pmu1_vbat_raw" type="u8" byteOffset="2"/>
+      <channel id="pmu1_temp1_c" type="u8" byteOffset="3"/>
+      <channel id="pmu1_temp2_c" type="u8" byteOffset="4"/>
+      <channel id="pmu1_temp3_c" type="u8" byteOffset="5"/>
+      <channel id="pmu1_temp4_c" type="u8" byteOffset="6"/>
+      <channel id="pmu1_const12_raw" type="u8" byteOffset="7"/>
+    </frame>
+    <frame offset="1" id="channel_states_packed">
+      <channel id="pmu1_ch12_packed" type="u8" byteOffset="0"/>
+      <channel id="pmu1_ch34_packed" type="u8" byteOffset="1"/>
+      <channel id="pmu1_ch56_packed" type="u8" byteOffset="2"/>
+      <channel id="pmu1_ch78_packed" type="u8" byteOffset="3"/>
+      <channel id="pmu1_ch910_packed" type="u8" byteOffset="4"/>
+      <channel id="pmu1_ch1112_packed" type="u8" byteOffset="5"/>
+    </frame>
+    <frame offset="2" id="analog_pulldown">
+      <channel id="pmu1_in1_raw" type="u8" byteOffset="0"/>
+      <channel id="pmu1_in2_raw" type="u8" byteOffset="1"/>
+      <channel id="pmu1_in3_raw" type="u8" byteOffset="2"/>
+      <channel id="pmu1_in4_raw" type="u8" byteOffset="3"/>
+      <channel id="pmu1_in5_raw" type="u8" byteOffset="4"/>
+    </frame>
+    <frame offset="3" id="analog_pullup">
+      <channel id="pmu1_in9_raw" type="u8" byteOffset="0"/>
+      <channel id="pmu1_in10_raw" type="u8" byteOffset="1"/>
+      <channel id="pmu1_in11_raw" type="u8" byteOffset="2"/>
+      <channel id="pmu1_in12_raw" type="u8" byteOffset="3"/>
+      <channel id="pmu1_in13_raw" type="u8" byteOffset="4"/>
+    </frame>
+    <frame offset="4" id="currents1_8">
+      <channel id="pmu1_c1" type="u8" byteOffset="0"/>
+      <channel id="pmu1_c2" type="u8" byteOffset="1"/>
+      <channel id="pmu1_c3" type="u8" byteOffset="2"/>
+      <channel id="pmu1_c4" type="u8" byteOffset="3"/>
+      <channel id="pmu1_c5" type="u8" byteOffset="4"/>
+      <channel id="pmu1_c6" type="u8" byteOffset="5"/>
+      <channel id="pmu1_c7" type="u8" byteOffset="6"/>
+      <channel id="pmu1_c8" type="u8" byteOffset="7"/>
+    </frame>
+    <frame offset="5" id="currents9_12">
+      <channel id="pmu1_c9" type="u8" byteOffset="0"/>
+      <channel id="pmu1_c10" type="u8" byteOffset="1"/>
+      <channel id="pmu1_c11" type="u8" byteOffset="2"/>
+      <channel id="pmu1_c12" type="u8" byteOffset="3"/>
+    </frame>
+
+  </mob>
+</CANbuseXport>

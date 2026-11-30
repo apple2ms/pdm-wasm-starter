@@ -76,6 +76,11 @@ networking, or blocking delays. Imports come from `env` in [pdm_api.h](include/p
 - RAM configuration changes are not automatically reverted on script unload. A separate
   save of device configuration can persist them; avoid changing protection settings casually.
 
+## CAN databases
+
+[Download DBC and CANx files and see the import guide](can/README.md) for
+PDM telemetry, ECU commands, and CAN keypads.
+
 ## Documentation and checks
 
 - [Host API and snapshot](docs/api.md)
